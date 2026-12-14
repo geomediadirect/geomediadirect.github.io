@@ -1,0 +1,19 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b1220"><meta name="description" content="Télé en direct, caméras des villes et des autoroutes, podcasts et journaux (droite, gauche, persécution des chrétiens), en français, anglais et espagnol."><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="GéoDirect"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="manifest" href="manifest.json"><link rel="icon" href="logo.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-192.png"><link rel="stylesheet" href="style.css"><title>GéoDirect — Télé en direct</title><script defer src="https://cdn.jsdelivr.net/npm/hls.js@1.6.13/dist/hls.min.js"></script><script defer src="app.js"></script></head><body>
+<header><div class="topbar"><div class="brand"><h1>Géo<em>Direct</em></h1><small>Télé par Internet · en direct</small></div><button id="update" class="help update" aria-label="Mise à jour" title="Mise à jour"><span class="ic" aria-hidden="true">⟳</span></button><button id="help" class="help" aria-label="Aide">?</button><a class="mark" href="./" aria-label="Accueil GéoDirect"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="GéoDirect">
+  <defs>
+    <linearGradient id="co-b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a45"/><stop offset="1" stop-color="#d2352a"/></linearGradient>
+    <linearGradient id="co-s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f3b6e"/><stop offset="1" stop-color="#0d1730"/></linearGradient>
+  </defs>
+  <path d="M24 9l8 9 8-9" fill="none" stroke="#ff7a45" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="24" cy="8" r="2.6" fill="#ff7a45"/><circle cx="40" cy="8" r="2.6" fill="#ff7a45"/>
+  <path d="M47 5.5a9 9 0 0 1 5 7.5M50.5 2a14 14 0 0 1 7 11" fill="none" stroke="#3fc1c9" stroke-width="2.6" stroke-linecap="round"/>
+  <rect x="5" y="18" width="54" height="38" rx="10" fill="url(#co-b)"/>
+  <rect x="10" y="23" width="44" height="28" rx="6" fill="url(#co-s)"/>
+  <path d="M28 31v12l10.5-6z" fill="#fff"/>
+  <path d="M22 59h20" stroke="#d2352a" stroke-width="3.2" stroke-linecap="round"/>
+</svg>
+</a></div></header><div class="bar"><div id="menu" class="chips menu" role="navigation" aria-label="Menu"></div><div id="langs" class="chips langs"></div></div>
+<main id="main"></main>
+<nav><button data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Accueil</span></button><button data-tab="channels"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2.5"/><path d="M8 21h8"/></svg><span>Chaînes</span></button><button data-tab="options"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg><span>Options</span></button></nav>
+<section id="player" hidden><div class="toolbar"><strong id="playing"></strong><button id="star" aria-label="Favori">☆</button><button id="close" aria-label="Fermer">✕</button></div><div id="screen"></div><div class="controls"><button id="fs">⛶ Plein écran</button><button id="expand">⤢ Agrandir</button><a id="external" target="_blank" rel="noopener noreferrer">Ouvrir ↗</a></div><div id="playerstatus" role="status"></div><div id="sources"></div></section>
+<section id="reader" hidden></section><div id="tour" hidden></div><div id="probe" aria-hidden="true"></div><div id="toast" role="status"></div></body></html>
